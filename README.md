@@ -21,6 +21,6 @@ I'm excited to share my latest AI/Computer Vision project: **Attendance Manageme
 
 This project helped me strengthen my skills in **Computer Vision**, **Python development**, **database integration**, and **building interactive AI applications**.
 
-🔗 **Live Demo:** https://attendance-mark-system-gcfwauwayghadcoappkfgy.streamlit.app/
+🔗 **Live Demo:** https://attendance-mark-system-bwgjwnceepmqejw7qi8qof.streamlit.app/
 
 #Python #OpenCV #ComputerVision #Streamlit #SQLite #AI #MachineLearning #Developer #GitHub #BuildInPublic #100DaysOfCode
